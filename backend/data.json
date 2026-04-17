@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "1776324754093",
+    "patientId": "PT-95261",
+    "name": "mmm ",
+    "age": "09",
+    "contact": "456789",
+    "gender": "Other",
+    "history": [],
+    "reports": [],
+    "createdAt": "2026-04-16T07:32:34.093Z"
+  },
+  {
+    "_id": "1776324782050",
+    "patientId": "PT-62198",
+    "name": "mm ",
+    "age": "8",
+    "contact": "765432",
+    "gender": "Male",
+    "history": [],
+    "reports": [
+      {
+        "fileName": "Pramila resume.pdf",
+        "filePath": "uploads/1776324816798-532442204.pdf",
+        "uploadDate": "2026-04-16T07:33:36.814Z"
+      }
+    ],
+    "createdAt": "2026-04-16T07:33:02.050Z"
+  }
+]
